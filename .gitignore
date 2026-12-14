@@ -1,0 +1,6 @@
+bin/
+obj/
+*.user
+.vs/
+# per-machine dev cert pointer
+scripts/devcert.thumbprint
